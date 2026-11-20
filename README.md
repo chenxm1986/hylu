@@ -36,6 +36,10 @@ Functions for both 32-bit integers and 64-bit integers are provided. The latter 
 
 History
 ============
++ Version 20261120
+	+ Added parm[25] (function already exists in previous versions)
+	+ Updated parm[21]
+
 + Version 20261110
 	+ Performance improvement for sequential factorization for highly sparse matrices
 

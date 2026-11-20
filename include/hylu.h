@@ -26,8 +26,7 @@
 /********** parm spec **********
 * parm[0]: output, version
 * parm[1]: input, timer. [default 0]: no timer | >0: microsecond-level timer | <0: millisecond-level timer
-* parm[2]: input, ordering method. [default 0]: automatic select | 1: approximate minimum degree | 2: approximate minimum degree variant
-		   | 3: nested dissection | 4: nested dissection variant | 5: best of 1 and 2 | 6: best of 3 and 4 | 7: best of 1-4
+* parm[2]: input, ordering method. [default 0]: automatic select | 1: approximate minimum degree | 2: approximate minimum degree variant | 3: nested dissection | 4: nested dissection variant | 5: best of 1 and 2 | 6: best of 3 and 4 | 7: best of 1-4
 * parm[3]: input, ordering method switch point. [default 0]: automatic control
 * parm[4]: output, selected ordering method (1-4)
 * parm[5]: input, minimum # of supernode columns. [default 32]
@@ -46,10 +45,11 @@
 * parm[18]: output (only for unsymmetric matrix), # of nonzeros in U, excluding diagonal
 * parm[19]: output, # of flops of factorization (excluding scaling)
 * parm[20]: output, # of flops of solving (excluding scaling)
-* parm[21]: input, whether to scale matrix. [default >0]: dynamic scaling | <0: static scaling (only for unsymmetric matrices; for symmetric matrices, <0 also means dynamic scaling) | 0: no scaling
+* parm[21]: input, whether to scale matrix. [default >0]: dynamic scaling | <0: static scaling (only for unsymmetric matrices) | 0: no scaling
 * parm[22]: input (only for unsymmetric matrix), symbolic factorization method. [default 0]: automatic control | >0: unsymmetric symbolic factorization | <0: symmetric symbolic factorization
 * parm[23]: input, whether to ensure consistent symbolic results between sequential and parallel executions. [default !=0]: enabled | 0: disabled
 * parm[24]: output, singular row index (zero row in general matrix or negative diagonal in SPD matrix), when factorization failed with -6
+* parm[25]: input, whether to perform equilibrium before static pivoting. [default !=0]: enabled | 0: disabled
 ********************************/
 
 #ifndef __cplusplus
